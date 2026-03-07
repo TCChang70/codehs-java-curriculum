@@ -1,4 +1,0 @@
-com/todoapp/controller/TodoServlet.class
-com/todoapp/model/TodoItem.class
-com/todoapp/model/TodoDAO.class
-com/todoapp/model/InMemoryTodoDAO.class

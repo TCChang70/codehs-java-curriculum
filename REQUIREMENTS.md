@@ -59,14 +59,14 @@
     │  HTTP Request
     ▼
 ┌─────────────────────────────┐
-│     Controller 層            │
+│     Controller 層           │
 │   TodoServlet.java          │  ← 負責接收請求、呼叫 DAO、轉發至 View
 └───────────┬─────────────────┘
             │                 │
-     呼叫    │          forward/redirect
+     呼叫   │           forward/redirect
             ▼                 ▼
 ┌───────────────────┐  ┌───────────────────┐
-│   Model 層         │  │   View 層          │
+│   Model 層        │  │   View 層         │
 │ TodoItem.java     │  │ list.jsp          │
 │ TodoDAO.java      │  │ add.jsp           │
 │ (資料存取物件)     │  │ edit.jsp          │
